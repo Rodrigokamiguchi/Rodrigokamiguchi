@@ -83,7 +83,7 @@ I am actively preparing for opportunities both in Brazil and internationally, wi
 
 - **HDI Support Center Analyst**
 - **ITIL 5 Foundation**
-- **ISO/IEC 27001**
+- **ISO/IEC 27001** in progress
 
 ---
 
