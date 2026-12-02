@@ -34,7 +34,9 @@ I am actively preparing for opportunities both in Brazil and internationally, wi
 
 ### 🎓 Education
 
-**Bachelor's Degree in Computer Science — UDF University Center**
+- **Bachelor's Degree in Computer Science** — Completed
+- **Technology Degree in Cybersecurity** — In Progress
+- **Postgraduate Specialization in Criminal and Judicial Forensics** — In Progress
 
 ---
 
